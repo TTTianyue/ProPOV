@@ -1,0 +1,29 @@
+ProPOV Freeware License
+
+Copyright (c) 2026 TTTianyue. All Rights Reserved.
+
+TTTianyue grants you permission to use this copy of ProPOV free of charge
+on your own computer for personal, non-commercial purposes.
+
+Except where applicable law expressly permits otherwise, you must obtain
+prior written permission from TTTianyue to decompile, disassemble, or
+reverse engineer ProPOV, extract its recognition modules, modify and
+repackage it, use it commercially, or redistribute it commercially or
+publicly, in whole or in part.
+
+PROPOV IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE EXTENT PERMITTED BY
+APPLICABLE LAW, TTTIANYUE IS NOT LIABLE FOR DAMAGES ARISING FROM YOUR
+USE OF OR INABILITY TO USE PROPOV.
+
+Third-party open-source components retain their respective licenses and
+copyrights. These include Python, FastAPI, React, yt-dlp, imageio-ffmpeg,
+FFmpeg, RapidOCR, ONNX Runtime, pywebview, and pystray. The ProPOV terms
+above apply only to the proprietary ProPOV software. Your rights under
+the third-party licenses, including any applicable reverse-engineering
+rights, remain in effect.
+
+For bundled FFmpeg binaries, check the specific build configuration for
+the applicable LGPL or GPL terms and the corresponding notice and source
+distribution obligations. See https://www.ffmpeg.org/legal.html.
